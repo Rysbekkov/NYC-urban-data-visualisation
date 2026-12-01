@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This Tableau project analyzes recycling collection across New York City's boroughs. It includes **one visualization in one Tableau workbook** to compare locations and highlight differences in urban environmental data.
+This Tableau project analyzes recycling collection and reported rat sightings across New York City's boroughs. It includes **four visualizations across two Tableau workbooks** to compare locations and highlight differences in urban environmental data.
 
 ## Interactive Tableau Dashboards
 
@@ -14,6 +14,22 @@ This dot chart compares **metal, glass, and plastic (MGP) recycling** collected 
 
 ![MGP recycling collection by NYC borough](Figures/recycling-collection.png)
 
+### 2. NYC Rat Sightings (2010–2013) (2010–2013)
+
+Three views compare reported rat sightings across boroughs and years. **Brooklyn had the highest counts in 2010–2012**, while **Staten Island had the lowest**. The sharp decrease in 2013 may reflect incomplete data rather than an actual decline in sightings.
+
+**Rat sightings by borough and year:** grouped bars compare boroughs within each year.
+
+![Rat sightings by borough and year](Figures/rat-sightings-by-year.png)
+
+**Annual rat sightings:** stacked bars show each borough's contribution to the yearly total.
+
+![Annual rat sightings by borough](Figures/annual-rat-sightings.png)
+
+**Rat sightings heatmap:** a highlight table uses color intensity to compare reported counts.
+
+![Rat sightings heatmap](Figures/rat-sightings-heatmap.png)
+
 ## Data & Methods
 
-Built in **Tableau** using NYC sanitation collection records. Methods include filtering and sorting. Findings describe patterns in the provided datasets and do not establish their causes.
+Built in **Tableau** using NYC sanitation collection records and reported rat sightings. Methods include filtering and sorting. Findings describe patterns in the provided datasets and do not establish their causes.
